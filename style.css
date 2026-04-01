@@ -56,7 +56,7 @@ label{
 
 input, select{
     width: 100%;
-    padding: 13 .px;
+    padding: 13px;
     border: 1px solid #ccc;
     border-radius: 6px;
 }
